@@ -1,0 +1,11 @@
+# build output
+build/
+*.app
+
+# macOS
+.DS_Store
+
+# Xcode (if opened there)
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
